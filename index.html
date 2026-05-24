@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Притулок для тварин "Лапка"</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="text/javascript">
+      const helpform = document.getElementById("Helpform");
+      const answerBox = document.getElementById("answerBox");
+      function Helpform(event) {
+        event.preventDefault();
+        const personName = document.getElementById("name").value;
+        alert(`${personName}, дякуємо за бажання допомагати! 🐾`);
+        helpForm:reset();
+      }
+    </script>
+</head>
+<body>
+    <header class="top-section">
+        <h1>Притулок для тварин "Лапка"</h1>
+        <p>Допоможемо знайти дім для кожного хвостика 🐾</p>
+    </header>
+    <main class="main-content">
+            <h2>Наші тварини</h2>
+            <div class="animal-list">
+                <div class="animal-box">
+                    <img src="images/1.jpg" alt="Собака">
+                    <h3>Бім</h3>
+                    <p>Добрий пес, 2 роки. Любить гуляти та гратися.</p>
+                </div>
+                <div class="animal-box">
+                    <img src="images/2.jpg" alt="Кіт">
+                    <h3>Мурчик</h3>
+                    <p>Спокійний кіт, 1 рік. Дуже лагідний.</p>
+                </div>
+                <div class="animal-box">
+                    <img src="images/3.jpg" alt="Собака">
+                    <h3>Рекс</h3>
+                    <p>Активний собака, шукає люблячу сім'ю.</p>
+                </div>
+            </div>
+            <h2>Історії успіху</h2>
+            <div class="success-card">
+                <h3>Белла знайшла дім ❤️</h3>
+                <p>Беллу взяли в нову сім'ю, де вона тепер щасливо живе.</p>
+            </div>
+            <div class="success-card">
+                <h3>Том став домашнім котом 🐱</h3>
+                <p>Після притулку Том знайшов люблячих господарів.</p>
+            </div>
+            <h2>Стати волонтером</h2>
+            <form id="helpForm" class="volunteer-form" onsubmit="Helpform(event)">
+                <input type="text" id="name" placeholder="Ваше ім'я" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <textarea id="message" placeholder="Чому хочете допомагати?" required></textarea>
+                <button type="submit">Відправити</button>
+            </form>
+            <div id="answerBox"></div>
+    </main>
+    <footer class="bottom-part">
+        <p>Притулок "Лапка" © 2026</p>
+    </footer>
+</body>
+</html>
